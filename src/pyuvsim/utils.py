@@ -105,9 +105,8 @@ def altaz_to_zenithangle_azimuth(altitude, azimuth):
         wh_neg = np.where(new_azimuth < -1e-9)
         if wh_neg[0].size > 0:
             new_azimuth[wh_neg] = new_azimuth[wh_neg] + np.pi * 2
-    elif new_azimuth.size == 1:
-        if new_azimuth < -1e-9:
-            new_azimuth = new_azimuth + np.pi * 2
+    elif new_azimuth.size == 1 and new_azimuth < -1e-9:
+        new_azimuth = new_azimuth + np.pi * 2
 
     return zenith_angle, new_azimuth
 
