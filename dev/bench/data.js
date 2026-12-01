@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796070517207,
+  "lastUpdate": 1796160138513,
   "repoUrl": "https://github.com/RadioAstronomySoftwareGroup/pyuvsim",
   "entries": {
     "Benchmark": [
@@ -4031,6 +4031,86 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.15701060993035953",
             "extra": "mean: 59.377954212000006 sec\nrounds: 2"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "brynah@phys.washington.edu",
+            "name": "Bryna Hazelton",
+            "username": "bhazelton"
+          },
+          "distinct": true,
+          "id": "3f6489a53be488e3943a78b502df29cc55795465",
+          "message": "Bump conda-incubator/setup-miniconda from 4.0.1 to 4.1.0\n\nBumps [conda-incubator/setup-miniconda](https://github.com/conda-incubator/setup-miniconda) from 4.0.1 to 4.1.0.\n- [Release notes](https://github.com/conda-incubator/setup-miniconda/releases)\n- [Changelog](https://github.com/conda-incubator/setup-miniconda/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/conda-incubator/setup-miniconda/compare/8ee1f361103df19b6f8c8655fd3967a8ecb162d5...be893c923ea9cf1cf7cd510fbdde27c7e18cbdcb)\n\n---\nupdated-dependencies:\n- dependency-name: conda-incubator/setup-miniconda\n  dependency-version: 4.1.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+          "timestamp": "2026-12-01T13:17:36-08:00",
+          "tree_id": "08f8a510c0d7379109bc18fa218f7b0f04815a71",
+          "url": "https://github.com/RadioAstronomySoftwareGroup/pyuvsim/commit/3f6489a53be488e3943a78b502df29cc55795465"
+        },
+        "date": 1796160137750,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "tests/test_run_ref.py::test_run_sim[1.1_baseline_number]",
+            "value": 0.2882629815201284,
+            "unit": "iter/sec",
+            "range": "stddev: 0.10048688598455678",
+            "extra": "mean: 3.469054523500006 sec\nrounds: 2"
+          },
+          {
+            "name": "tests/test_run_ref.py::test_run_sim[1.5_uvbeam]",
+            "value": 0.04569169274088644,
+            "unit": "iter/sec",
+            "range": "stddev: 0.30054062293588124",
+            "extra": "mean: 21.885816436499994 sec\nrounds: 2"
+          },
+          {
+            "name": "tests/test_run_ref.py::test_run_sim[1.8_lunar]",
+            "value": 0.6353490055747215,
+            "unit": "iter/sec",
+            "range": "stddev: 0.11668350197625764",
+            "extra": "mean: 1.5739380894999968 sec\nrounds: 2"
+          },
+          {
+            "name": "tests/test_run_ref.py::test_run_sim[1.2_time_axis]",
+            "value": 0.049646101593744565,
+            "unit": "iter/sec",
+            "range": "stddev: 0.18668202032866907",
+            "extra": "mean: 20.142568457500005 sec\nrounds: 2"
+          },
+          {
+            "name": "tests/test_run_ref.py::test_run_sim[1.6_healpix]",
+            "value": 1.770172714556902,
+            "unit": "iter/sec",
+            "range": "stddev: 0.01751801542507905",
+            "extra": "mean: 564.916627499997 msec\nrounds: 2"
+          },
+          {
+            "name": "tests/test_run_ref.py::test_run_sim[1.4_source_axis]",
+            "value": 0.05629186494848208,
+            "unit": "iter/sec",
+            "range": "stddev: 0.10989304029811195",
+            "extra": "mean: 17.764556226999993 sec\nrounds: 2"
+          },
+          {
+            "name": "tests/test_run_ref.py::test_run_sim[1.7_multi_beam]",
+            "value": 0.011088959799840103,
+            "unit": "iter/sec",
+            "range": "stddev: 0.3273933444840335",
+            "extra": "mean: 90.179784042 sec\nrounds: 2"
+          },
+          {
+            "name": "tests/test_run_ref.py::test_run_sim[1.3_frequency_axis]",
+            "value": 0.030753436344638393,
+            "unit": "iter/sec",
+            "range": "stddev: 0.4936914569171645",
+            "extra": "mean: 32.51669142899999 sec\nrounds: 2"
           }
         ]
       }
