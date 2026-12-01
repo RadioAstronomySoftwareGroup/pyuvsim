@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796160138513,
+  "lastUpdate": 1796165866313,
   "repoUrl": "https://github.com/RadioAstronomySoftwareGroup/pyuvsim",
   "entries": {
     "Benchmark": [
@@ -4111,6 +4111,86 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.4936914569171645",
             "extra": "mean: 32.51669142899999 sec\nrounds: 2"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "brynah@phys.washington.edu",
+            "name": "Bryna Hazelton",
+            "username": "bhazelton"
+          },
+          "distinct": true,
+          "id": "dd7270931fcc43c23fbafff29f1c9f2dfa1790bb",
+          "message": "Bump actions/download-artifact from 8.0.1 to 8.0.2\n\nBumps [actions/download-artifact](https://github.com/actions/download-artifact) from 8.0.1 to 8.0.2.\n- [Release notes](https://github.com/actions/download-artifact/releases)\n- [Commits](https://github.com/actions/download-artifact/compare/3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c...9000827ccba6bdab643e8b6fd33ac0654aef8333)\n\n---\nupdated-dependencies:\n- dependency-name: actions/download-artifact\n  dependency-version: 8.0.2\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+          "timestamp": "2026-12-01T13:53:42-08:00",
+          "tree_id": "3d32fdff6d47bcbb8dbe3d960765af4096d64554",
+          "url": "https://github.com/RadioAstronomySoftwareGroup/pyuvsim/commit/dd7270931fcc43c23fbafff29f1c9f2dfa1790bb"
+        },
+        "date": 1796165865586,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "tests/test_run_ref.py::test_run_sim[1.7_multi_beam]",
+            "value": 0.011160914199797672,
+            "unit": "iter/sec",
+            "range": "stddev: 0.2604261186563316",
+            "extra": "mean: 89.59839508650002 sec\nrounds: 2"
+          },
+          {
+            "name": "tests/test_run_ref.py::test_run_sim[1.6_healpix]",
+            "value": 2.2827994221790364,
+            "unit": "iter/sec",
+            "range": "stddev: 0.009618130784413434",
+            "extra": "mean: 438.05863550002755 msec\nrounds: 2"
+          },
+          {
+            "name": "tests/test_run_ref.py::test_run_sim[1.8_lunar]",
+            "value": 0.6930292529619446,
+            "unit": "iter/sec",
+            "range": "stddev: 0.09589886747545467",
+            "extra": "mean: 1.4429405334999785 sec\nrounds: 2"
+          },
+          {
+            "name": "tests/test_run_ref.py::test_run_sim[1.1_baseline_number]",
+            "value": 0.2886373418047023,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0946796534572433",
+            "extra": "mean: 3.464555187999963 sec\nrounds: 2"
+          },
+          {
+            "name": "tests/test_run_ref.py::test_run_sim[1.4_source_axis]",
+            "value": 0.05158293223496661,
+            "unit": "iter/sec",
+            "range": "stddev: 0.16552006587123416",
+            "extra": "mean: 19.386257365999995 sec\nrounds: 2"
+          },
+          {
+            "name": "tests/test_run_ref.py::test_run_sim[1.5_uvbeam]",
+            "value": 0.05754855038421422,
+            "unit": "iter/sec",
+            "range": "stddev: 0.1675443853065637",
+            "extra": "mean: 17.376632310000005 sec\nrounds: 2"
+          },
+          {
+            "name": "tests/test_run_ref.py::test_run_sim[1.2_time_axis]",
+            "value": 0.03508555017350045,
+            "unit": "iter/sec",
+            "range": "stddev: 0.5673020174221404",
+            "extra": "mean: 28.501761980499992 sec\nrounds: 2"
+          },
+          {
+            "name": "tests/test_run_ref.py::test_run_sim[1.3_frequency_axis]",
+            "value": 0.03734410424117222,
+            "unit": "iter/sec",
+            "range": "stddev: 0.14617360878163368",
+            "extra": "mean: 26.777988663000002 sec\nrounds: 2"
           }
         ]
       }
