@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796165880411,
+  "lastUpdate": 1796165897765,
   "repoUrl": "https://github.com/RadioAstronomySoftwareGroup/pyuvsim",
   "entries": {
     "Benchmark": [
@@ -4271,6 +4271,86 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.006138974502155098",
             "extra": "mean: 441.4990275000008 msec\nrounds: 2"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "bryna.hazelton@gmail.com",
+            "name": "Bryna Hazelton",
+            "username": "bhazelton"
+          },
+          "committer": {
+            "email": "brynah@phys.washington.edu",
+            "name": "Bryna Hazelton",
+            "username": "bhazelton"
+          },
+          "distinct": true,
+          "id": "97c2078863ebdecc4480248ed4cbbcd40e7c9106",
+          "message": "combine if statements per ruff (SIM102)",
+          "timestamp": "2026-12-01T14:08:05-08:00",
+          "tree_id": "a4cbe617003469866edc8e0b23383d9f121cb14e",
+          "url": "https://github.com/RadioAstronomySoftwareGroup/pyuvsim/commit/97c2078863ebdecc4480248ed4cbbcd40e7c9106"
+        },
+        "date": 1796165896846,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "tests/test_run_ref.py::test_run_sim[1.3_frequency_axis]",
+            "value": 0.02465473759477708,
+            "unit": "iter/sec",
+            "range": "stddev: 0.027408574653295624",
+            "extra": "mean: 40.560155879 sec\nrounds: 2"
+          },
+          {
+            "name": "tests/test_run_ref.py::test_run_sim[1.6_healpix]",
+            "value": 2.9691284351359175,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0038238418467177932",
+            "extra": "mean: 336.799172500001 msec\nrounds: 2"
+          },
+          {
+            "name": "tests/test_run_ref.py::test_run_sim[1.8_lunar]",
+            "value": 0.6713517206078592,
+            "unit": "iter/sec",
+            "range": "stddev: 0.1522447455805138",
+            "extra": "mean: 1.4895321920000058 sec\nrounds: 2"
+          },
+          {
+            "name": "tests/test_run_ref.py::test_run_sim[1.2_time_axis]",
+            "value": 0.0377125616202475,
+            "unit": "iter/sec",
+            "range": "stddev: 0.13806632052968787",
+            "extra": "mean: 26.516363700499994 sec\nrounds: 2"
+          },
+          {
+            "name": "tests/test_run_ref.py::test_run_sim[1.7_multi_beam]",
+            "value": 0.027046497324578846,
+            "unit": "iter/sec",
+            "range": "stddev: 0.2670086273012103",
+            "extra": "mean: 36.97336435099999 sec\nrounds: 2"
+          },
+          {
+            "name": "tests/test_run_ref.py::test_run_sim[1.5_uvbeam]",
+            "value": 0.05368653112179174,
+            "unit": "iter/sec",
+            "range": "stddev: 0.21655345638610138",
+            "extra": "mean: 18.6266458105 sec\nrounds: 2"
+          },
+          {
+            "name": "tests/test_run_ref.py::test_run_sim[1.1_baseline_number]",
+            "value": 0.2895052282202251,
+            "unit": "iter/sec",
+            "range": "stddev: 0.09204734239818867",
+            "extra": "mean: 3.454169052999987 sec\nrounds: 2"
+          },
+          {
+            "name": "tests/test_run_ref.py::test_run_sim[1.4_source_axis]",
+            "value": 0.03904228648984449,
+            "unit": "iter/sec",
+            "range": "stddev: 0.04187833618327057",
+            "extra": "mean: 25.613253984500005 sec\nrounds: 2"
           }
         ]
       }
